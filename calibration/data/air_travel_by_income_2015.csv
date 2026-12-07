@@ -1,0 +1,8 @@
+# Self-described air travel frequency by family income (in percent of each income group).
+# Source: YouGov, June 3-4 2015, Question 1 "Air Travel Frequency", N = 998.
+# See ../../data/tabs_OPI_tsa_20150604.pdf (and the statista export in the same folder).
+# The ">80" column sums to 99 in the source because of rounding.
+income_bracket_thousand_usd,never_flown,occasional,frequent,unweighted_n
+0-40,32,65,3,375
+40-80,17,77,6,295
+80+,7,73,19,199

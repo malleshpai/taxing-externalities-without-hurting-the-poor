@@ -1,0 +1,13 @@
+# Percent distribution of US households by total money income (thousand dollars per year).
+# Source: US Census Bureau, "Income in the United States: 2021" (P60-276), Table A-2, all races, 2021 dollars.
+# See ../../data/housefoldincomedata.pdf, page 16.
+bin,census_2021,census_2015
+0-15,9.3,9.8
+15-25,8.1,9.3
+25-35,7.8,9.3
+35-50,10.9,11.7
+50-75,16.2,16.2
+75-100,11.9,12.1
+100-150,15.9,15.7
+150-200,8.3,7.6
+>200,11.6,8.4

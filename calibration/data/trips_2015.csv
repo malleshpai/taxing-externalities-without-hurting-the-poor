@@ -1,0 +1,15 @@
+# Share of US adults by number of airline round trips taken in 2015.
+# Source: Airlines for America / Ipsos, "Air Travelers in America: Annual Survey" (2016 report on 2015 travel),
+# slide "Trips per Airline Traveler", panel "All American Adults". See ../../data/2016Survey.pdf.
+# The survey reports an average of 2.1 trips per adult. The last bin is "9 or more".
+trips,share
+0,0.55
+1,0.14
+2,0.09
+3,0.05
+4,0.04
+5,0.02
+6,0.03
+7,0.01
+8,0.01
+9+,0.06
