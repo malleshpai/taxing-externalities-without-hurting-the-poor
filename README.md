@@ -1,6 +1,6 @@
 # Taxing Externalities without Hurting the Poor
 
-**Mallesh M. Pai** (Rice University) and **Philipp Strack** (Yale University)
+**Mallesh M. Pai** (Tempo Labs) and **Philipp Strack** (Yale University)
 
 This repository contains the manuscript source, compiled PDF, source data, and Python replication package for *Taxing Externalities without Hurting the Poor*.
 
